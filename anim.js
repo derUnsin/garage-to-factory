@@ -11,6 +11,11 @@
     io.observe(el);
   }
 
+  // Video-Schleife: bei reduzierter Bewegung angehalten mit Steuerelementen
+  document.querySelectorAll('.loopvid').forEach(function (v) {
+    if (reduce) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }
+  });
+
   // Einfache Einblendungen
   document.querySelectorAll('.rv').forEach(function (el) {
     onView(el, function (t) { t.classList.add('in'); }, 0.2);
