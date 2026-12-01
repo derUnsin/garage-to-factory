@@ -195,3 +195,7 @@ footer .social a:hover,footer .social a:focus-visible{box-shadow:inset 0 0 0 2px
   .stage span,.counter .pop{opacity:1;transform:none}
   .van{left:calc(70% - 190px)}
 }
+/* Trailer (selbst gehostet, kein Autoplay) */
+.trailer{margin-top:40px}
+.trailer video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#000;border-radius:16px;border:1px solid var(--line)}
+.trailer .hint{margin:8px 0 0;color:var(--muted);font-size:14px}

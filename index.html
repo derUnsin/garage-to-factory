@@ -42,6 +42,14 @@
     </div>
   </section>
 
+  <section class="trailer rv">
+    <h2><small>Trailer</small>Das Spiel in zwei Minuten.</h2>
+    <video controls preload="none" playsinline poster="video/trailer-poster.jpg" width="1920" height="1080" aria-label="Trailer zu Garage to Factory, englisch, mit Musik">
+      <source src="video/trailer-en.mp4" type="video/mp4">
+    </video>
+    <p class="hint">Englisch, mit Musik.</p>
+  </section>
+
   <section class="loop rv">
     <video class="loopvid" autoplay muted loop playsinline preload="auto" poster="video/ablauf-de.jpg" width="720" height="1280" aria-label="Spielszenen ohne Ton: Auftrag annehmen, mit dem Laser fertigen, packen, Sendro holt ab, Kontostand steigt">
       <source src="video/ablauf-de.mp4" type="video/mp4">
@@ -56,7 +64,7 @@
   <ul class="flow">
     <span class="rail"><i></i></span>
     <li><svg class="ico" viewBox="0 0 56 56"><rect x="8" y="10" width="40" height="28" rx="3"/><path d="M22 46h12M28 38v8"/><path d="M15 19h18M15 25h12M15 31h8"/><path d="M38 26l3 3 6-7"/></svg><b>Auftrag</b><p>Kunden schicken Aufträge per E-Mail: Teile, Menge, Termin.</p></li>
-    <li><svg class="ico" viewBox="0 0 56 56"><rect x="8" y="8" width="40" height="40" rx="3"/><path d="M8 18h40"/><path d="M24 18v8h8v-8"/><path d="M28 26v6"/><path d="M18 40h20M20 36h16"/></svg><b>Fertigen</b><p>3D-Drucker, Laser und Fräse – jede Maschine mit wenigen Handgriffen.</p></li>
+    <li><svg class="ico" viewBox="0 0 56 56"><rect x="8" y="8" width="40" height="40" rx="3"/><path d="M8 18h40"/><path d="M24 18v8h8v-8"/><path d="M28 26v6"/><path d="M18 40h20M20 36h16"/></svg><b>Fertigen</b><p>3D-Drucker, Harzdrucker, Laser, Fräse und CNC-Fräse – jede Maschine mit wenigen Handgriffen.</p></li>
     <li><svg class="ico" viewBox="0 0 56 56"><path d="M10 20l18-9 18 9v20l-18 9-18-9z"/><path d="M10 20l18 9 18-9M28 29v20"/><path d="M19 15.5l18 9"/></svg><b>Packen</b><p>Teile prüfen, in den Karton, Lieferschein drauf.</p></li>
     <li><svg class="ico" viewBox="0 0 56 56"><path d="M6 16h28v22H6z"/><path d="M34 22h9l7 8v8H34z"/><circle cx="15" cy="41" r="4"/><circle cx="41" cy="41" r="4"/><path d="M38 23v7h11"/></svg><b>Verschicken</b><p>Sendro holt ab. Meistens vorsichtig.</p></li>
     <li><svg class="ico" viewBox="0 0 56 56"><path d="M6 46h44"/><path d="M8 46V34l7-5 7 5v12"/><path d="M24 46V28l9-6 9 6v18"/><path d="M42 46V18l4-3 4 3v28"/><path d="M12 22l10-8 8 6 14-12"/><path d="M38 8h6v6"/></svg><b>Wachsen</b><p>Geld verdienen, bessere Maschinen kaufen, mehr Platz.</p></li>
@@ -65,7 +73,7 @@
   <h2 class="rv"><small>Echte Preise aus dem Spiel</small>Was kostet eine Werkstatt?</h2>
   <div class="counter rv" data-locale="de-DE">
     <div><div class="lbl">Gesamt</div><div class="val">0</div></div>
-    <div class="pops"><span class="pop" data-add="1400">2 Drucker + Werkbank <em>+1.400,00 €</em></span><span class="pop" data-add="750">Laser + Werkbank <em>+750,00 €</em></span><span class="pop" data-add="380">Regale + Packtisch <em>+380,00 €</em></span><span class="pop" data-add="3500">Fräse <em>+3.500,00 €</em></span><span class="pop" data-add="660">6 LED-Panels <em>+660,00 €</em></span></div>
+    <div class="pops"><span class="pop" data-add="1400">2 3D-Drucker + Werkbank <em>+1.400,00 €</em></span><span class="pop" data-add="550">Harzdrucker <em>+550,00 €</em></span><span class="pop" data-add="750">Laser + Werkbank <em>+750,00 €</em></span><span class="pop" data-add="380">Regale + Packtisch <em>+380,00 €</em></span><span class="pop" data-add="3500">Fräse <em>+3.500,00 €</em></span><span class="pop" data-add="18000">CNC-Fräse <em>+18.000,00 €</em></span><span class="pop" data-add="660">6 LED-Panels <em>+660,00 €</em></span></div>
   </div>
 
   <h2 class="rv"><small>Umzug in Stufen</small>Die Garage ist irgendwann zu klein.</h2>
@@ -93,6 +101,9 @@
     <figure><img src="bilder/galerie/laser.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Laser schneidet eine Holzplatte, der Strahl leuchtet orange"><figcaption>Laser</figcaption></figure>
     <figure><img src="bilder/galerie/fraese.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Fräse fräst ein Werkstück im Schraubstock, Späne fliegen"><figcaption>Fräse</figcaption></figure>
     <figure><img src="bilder/galerie/sendro-wurf.jpg" width="960" height="540" loading="lazy" decoding="async" alt="Ein Karton fliegt über den Zaun auf die Lieferfläche – Sendro liefert"><figcaption>Sendro-Wurf</figcaption></figure>
+    <figure><img src="bilder/galerie/cnc.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="CNC-Fräse Ruvel VC 6 fräst mit Kühlmittel, daneben das Bedienpult"><figcaption>CNC-Fräse</figcaption></figure>
+    <figure><img src="bilder/galerie/harz.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Harzdrucker Lahnar R1 und Wasch- und Härtestation W1 auf der Werkbank"><figcaption>Harzdrucker</figcaption></figure>
+    <figure><img src="bilder/galerie/kran.jpg" width="1600" height="900" loading="lazy" decoding="async" alt="Kranwagen hebt eine CNC-Fräse vor der Halle vom Lkw"><figcaption>Lieferung</figcaption></figure>
   </div>
 
   <h2 class="rv"><small>Dabei sein</small>Bau mit.</h2>
